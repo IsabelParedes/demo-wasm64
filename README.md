@@ -1,8 +1,8 @@
-# JupyterLite wasm64 demo
-
 <p align="center">
-  <img alt="wasm64" src="assets/wasm64.svg" width="300">
+  <img alt="wasm64 block logo" src="assets/wasm64.svg" width="300">
 </p>
+
+# JupyterLite wasm64 demo
 
 A [JupyterLite](https://jupyterlite.readthedocs.io/) site that runs **xeus** kernels compiled for **`emscripten-wasm64`** (WebAssembly Memory64), using packages from the [emscripten-forge/6x](https://prefix.dev/channels/@emscripten-forge/6x) channel.
 
