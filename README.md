@@ -4,7 +4,7 @@
   <img alt="wasm64" src="assets/wasm64.svg" width="300">
 </p>
 
-A [JupyterLite](https://jupyterlite.readthedocs.io/) site that runs **xeus** kernels compiled for **`emscripten-wasm64`** (WebAssembly Memory64), using packages from the [emscripten-forge 6x](https://prefix.dev/channels/@emscripten-forge/6x) channel.
+A [JupyterLite](https://jupyterlite.readthedocs.io/) site that runs **xeus** kernels compiled for **`emscripten-wasm64`** (WebAssembly Memory64), using packages from the [emscripten-forge/6x](https://prefix.dev/channels/@emscripten-forge/6x) channel.
 
 It ships a multi-language notebook stack that runs entirely in the browser on wasm64, with no backend kernel server required.
 
