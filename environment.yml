@@ -8,3 +8,8 @@ dependencies:
   - xeus-r
   - xeus-octave
   - xeus-cpp
+  - xeus-haskell
+  - xeus-lfortran
+  - xeus-lua
+  - xeus-nelson
+  - xeus-ocaml
