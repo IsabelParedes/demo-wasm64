@@ -3,13 +3,22 @@ channels:
   - https://prefix.dev/emscripten-forge/6x
   - https://prefix.dev/conda-forge
 dependencies:
+  # PYTHON
   - xeus-python
   - ipycanvas
+  # R
   - xeus-r
+  - r-colorspace
+  - r-igraph
+  - r-flexclust
+  - r-randomforest
+  # OCTAVE
   - xeus-octave
-  - xeus-cpp
-  - xeus-haskell
+  - octave-datatypes
+  - octave-image
+  # LFORTRAN
   - xeus-lfortran
-  - xeus-lua
+  # NELSON
   - xeus-nelson
+  # OCAML
   - xeus-ocaml
