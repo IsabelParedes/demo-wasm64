@@ -15,12 +15,12 @@ It ships a multi-language notebook stack that runs entirely in the browser on wa
 
 | Kernel | Notebook |
 | --- | --- |
-| **Xeus-Python** | [`python.ipynb`](https://isabelparedes.github.io/demo-wasm64/notebooks/?path=python.ipynb) |
-| **Xeus-R** | [`r.ipynb`](https://isabelparedes.github.io/demo-wasm64/notebooks/?path=r.ipynb) |
-| **Xeus-Octave** | [`octave.ipynb`](https://isabelparedes.github.io/demo-wasm64/notebooks/?path=octave.ipynb) |
-| **Xeus-LFortran** | [`lfortran.ipynb`](https://isabelparedes.github.io/demo-wasm64/notebooks/?path=lfortran.ipynb) |
-| **Xeus-Nelson** | [`nelson.ipynb`](https://isabelparedes.github.io/demo-wasm64/notebooks/?path=nelson.ipynb) |
-| **Xeus-OCaml** | [`ocaml.ipynb`](https://isabelparedes.github.io/demo-wasm64/notebooks/?path=ocaml.ipynb) |
+| Xeus-LFortran | [`lfortran.ipynb`](https://isabelparedes.github.io/demo-wasm64/notebooks/?path=lfortran.ipynb) |
+| Xeus-Nelson | [`nelson.ipynb`](https://isabelparedes.github.io/demo-wasm64/notebooks/?path=nelson.ipynb) |
+| Xeus-OCaml | [`ocaml.ipynb`](https://isabelparedes.github.io/demo-wasm64/notebooks/?path=ocaml.ipynb) |
+| Xeus-Octave | [`octave.ipynb`](https://isabelparedes.github.io/demo-wasm64/notebooks/?path=octave.ipynb) |
+| Xeus-Python | [`python.ipynb`](https://isabelparedes.github.io/demo-wasm64/notebooks/?path=python.ipynb) |
+| Xeus-R | [`r.ipynb`](https://isabelparedes.github.io/demo-wasm64/notebooks/?path=r.ipynb) |
 
 The runtime environment is defined in [`environment.yml`](environment.yml).
 
