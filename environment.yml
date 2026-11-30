@@ -22,5 +22,3 @@ dependencies:
   - xeus-nelson
   # OCAML
   - xeus-ocaml
-  # C++
-  - xeus-cpp
